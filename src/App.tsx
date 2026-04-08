@@ -54,42 +54,42 @@ const SKILLS: SkillCategory[] = [
   {
     title: "Identity & Access Management",
     icon: <ShieldCheck className="w-6 h-6 text-accent-blue" />,
-    skills: ["SSO", "MFA", "SCIM", "RBAC", "Conditional Access", "Azure AD/Entra ID", "Okta (conceptual)", "Least-privilege access"]
+    skills: ["SSO", "SCIM", "MFA", "Conditional Access", "RBAC", "Least Privilege", "Azure AD/Entra ID", "Okta (concepts)", "ConductorOne (transferable)"]
   },
   {
     title: "SaaS & Cloud Administration",
     icon: <Cloud className="w-6 h-6 text-accent-blue" />,
-    skills: ["Microsoft 365 (Exchange, Teams, SharePoint)", "Google Workspace", "Slack", "Zoom", "Notion"]
+    skills: ["Microsoft 365 (Exchange, Teams, SharePoint, OneDrive)", "Google Workspace", "Slack", "Notion", "Zoom"]
   },
   {
     title: "Endpoint & MDM",
     icon: <Monitor className="w-6 h-6 text-accent-blue" />,
-    skills: ["macOS MDM", "Apple Business Manager", "SimpleMDM", "Microsoft Intune", "Windows endpoint deployment", "Device compliance"]
+    skills: ["macOS Device Management", "Apple Business Manager (ABM)", "SimpleMDM", "Microsoft Intune", "Windows endpoint deployment & troubleshooting"]
   },
   {
-    title: "ITSM & Support",
-    icon: <LifeBuoy className="w-6 h-6 text-accent-blue" />,
-    skills: ["Freshservice (Expert Certified)", "Freshdesk", "Jira Service Management", "Zendesk", "SLA-based triage", "L2/L3 resolution"]
-  },
-  {
-    title: "Automation & Scripting",
+    title: "Automation & Workflows",
     icon: <Code className="w-6 h-6 text-accent-blue" />,
-    skills: ["PowerShell", "Bash", "Python", "User provisioning automation", "n8n (transferable)"]
+    skills: ["User provisioning automation", "PowerShell", "Bash", "Python scripting", "iPaaS/workflow automation (n8n, Okta Workflows)"]
+  },
+  {
+    title: "ITSM, CRM & Ticketing",
+    icon: <LifeBuoy className="w-6 h-6 text-accent-blue" />,
+    skills: ["Freshservice (Expert Certified)", "Freshdesk", "Hubspot", "Zendesk", "SLA-based incident triage", "Jira Service Management"]
   },
   {
     title: "Security & Compliance",
     icon: <Lock className="w-6 h-6 text-accent-blue" />,
-    skills: ["Endpoint compliance", "Access audits", "ISO 27001 awareness", "SOC 2 awareness", "MFA enforcement", "Patch management"]
+    skills: ["Endpoint compliance", "Access audits", "Device security policies", "ISO 27001", "SOC 2 awareness", "Data privacy controls"]
   },
   {
-    title: "Infrastructure & Networking",
-    icon: <Network className="w-6 h-6 text-accent-blue" />,
-    skills: ["DNS", "DHCP", "VPN troubleshooting", "Firewalls", "Windows Server", "Linux (Ubuntu/CentOS)"]
+    title: "License & SaaS Management",
+    icon: <Briefcase className="w-6 h-6 text-accent-blue" />,
+    skills: ["License utilization audits", "SaaS cost optimization", "Onboarding/offboarding workflow design", "Partnering with People Ops"]
   },
   {
-    title: "Documentation",
+    title: "Documentation & Self-Service",
     icon: <FileText className="w-6 h-6 text-accent-blue" />,
-    skills: ["IT runbooks", "SOPs", "Knowledge base development", "Process improvement"]
+    skills: ["IT documentation", "Runbooks", "Process improvement", "Knowledge base development"]
   }
 ];
 
@@ -99,10 +99,11 @@ const EXPERIENCE: ExperienceItem[] = [
     role: "IT Associate",
     period: "Aug 2025 – Jan 2026",
     description: [
-      "Administered Google Workspace: user provisioning/de-provisioning, access control, password resets, security configurations",
-      "Provided L2 technical support across Windows systems and cloud SaaS tools in a healthcare environment",
-      "Managed IT asset inventory, device lifecycle, and endpoint troubleshooting",
-      "Assisted with onboarding/offboarding, including account setup and device handover"
+      "Administered Google Workspace for the organization, managing user provisioning, de-provisioning, access control, password resets, and security configurations",
+      "Provided L2 technical support for internal users across Windows systems and cloud-based SaaS tools, ensuring minimal downtime and fast resolution",
+      "Managed IT asset inventory and device lifecycle — tracking assignments, configurations, and compliance across laptops and peripherals",
+      "Supported endpoint configuration, troubleshooting, and maintenance; diagnosed and resolved hardware, software, and network-related issues",
+      "Assisted with onboarding and offboarding processes, including account setup, access revocation, and device handover"
     ]
   },
   {
@@ -110,14 +111,14 @@ const EXPERIENCE: ExperienceItem[] = [
     role: "Technical Support Engineer",
     period: "Jan 2023 – Aug 2025",
     description: [
-      "Managed Microsoft 365 administration for multiple enterprise MSP clients: user lifecycle, license assignment, Azure AD provisioning, MFA, and conditional access",
-      "Led macOS MDM implementation using Apple Business Manager + SimpleMDM for automated device enrollment and policy enforcement",
-      "Administered Microsoft Intune for MDM: security policies, device compliance, and access control",
-      "Conducted license utilization audits across Microsoft, Oracle, and Adobe — optimising SaaS costs across a multi-client stack",
-      "Resolved L2/L3 incidents via Freshservice, consistently meeting SLA targets across finance, legal, and healthcare clients",
-      "Delivered ITSM implementation including service desk workflows, asset management, and ITIL-aligned practices (Freshservice, Freshdesk, HubSpot)",
-      "Supported network troubleshooting: DNS, DHCP, VPNs, firewalls, connectivity issues across distributed environments",
-      "Assisted with ISO 27001 audit preparation: documentation, access reviews, and security control implementation"
+      "Managed day-to-day Microsoft 365 administration for multiple enterprise MSP clients: user lifecycle, license assignment, Azure AD provisioning, MFA, and conditional access",
+      "Executed user onboarding and offboarding procedures, ensuring secure, auditable access provisioning across SaaS platforms — partnering with HR and Operations",
+      "Led macOS Mobile Device Management (MDM) implementation using Apple Business Manager (ABM) and SimpleMDM for automated device enrollment",
+      "Performed endpoint deployment, configuration, and troubleshooting across Windows and macOS devices; enforced device compliance policies",
+      "Administered Microsoft Intune for corporate mobile device management, enforcing security policies and access control across endpoints",
+      "Conducted license utilization analysis across Microsoft, Oracle, and Adobe products, identifying underutilized licenses and optimizing SaaS costs",
+      "Responded to incidents and service requests via Freshservice ticketing system, consistently meeting SLA requirements for finance, legal, and healthcare clients",
+      "Delivered CRM and ITSM implementation, including service desk workflows and ITIL-aligned practices using Freshservice, Freshdesk and Hubspot"
     ]
   },
   {
@@ -125,8 +126,8 @@ const EXPERIENCE: ExperienceItem[] = [
     role: "ICT Subject Teacher & IT Support",
     period: "Dec 2021 – Nov 2022",
     description: [
-      "Provided daily L1/L2 IT support to staff and students",
-      "Maintained computer laboratory, managing device availability and software configurations"
+      "Provided daily L1/L2 IT support to staff and students across the school's computer infrastructure",
+      "Maintained and administered the school computer laboratory, managing device availability and software configurations"
     ]
   }
 ];
@@ -338,10 +339,14 @@ export default function App() {
               transition={{ delay: 0.4 }}
               className="flex flex-wrap gap-4"
             >
-              <button className="bg-accent-blue text-white px-8 py-4 rounded-xl font-bold flex items-center gap-2 hover:bg-accent-blue/90 transition-all shadow-lg shadow-accent-blue/20 hover:shadow-xl hover:shadow-accent-blue/30">
+              <a 
+                href="/cv.pdf" 
+                download="Toluwani_Ajani_CV.pdf"
+                className="bg-accent-blue text-white px-8 py-4 rounded-xl font-bold flex items-center gap-2 hover:bg-accent-blue/90 transition-all shadow-lg shadow-accent-blue/20 hover:shadow-xl hover:shadow-accent-blue/30"
+              >
                 <Download className="w-5 h-5" />
                 Download CV
-              </button>
+              </a>
               <a href="#contact" className="bg-white text-dark-navy border border-border-blue px-8 py-4 rounded-xl font-bold hover:bg-primary-bg transition-all shadow-sm">
                 Contact Me
               </a>
@@ -367,8 +372,13 @@ export default function App() {
               className="relative"
             >
               <div className="aspect-square bg-primary-bg rounded-3xl overflow-hidden border-2 border-border-blue p-4">
-                <div className="w-full h-full bg-white rounded-2xl flex items-center justify-center">
-                  <Briefcase className="w-32 h-32 text-accent-blue/20" />
+                <div className="w-full h-full bg-white rounded-2xl flex items-center justify-center overflow-hidden">
+                  <img 
+                    src="/profile.jpg" 
+                    alt="Toluwani Ajani" 
+                    className="w-full h-full object-cover object-top"
+                    referrerPolicy="no-referrer"
+                  />
                 </div>
               </div>
               <div className="absolute -bottom-6 -right-6 bg-accent-blue text-white p-6 rounded-2xl shadow-xl">
@@ -497,12 +507,9 @@ export default function App() {
                 className="bg-white p-8 rounded-card border border-border-blue card-hover flex flex-col h-full border-l-4 border-l-accent-blue"
               >
                 <h3 className="text-xl font-bold text-dark-navy mb-4">{project.title}</h3>
-                <p className="text-dark-navy/60 text-sm leading-relaxed mb-8 flex-grow">
+                <p className="text-dark-navy/60 text-sm leading-relaxed flex-grow">
                   {project.description}
                 </p>
-                <div className="flex items-center gap-2 text-accent-blue font-bold text-sm group cursor-pointer">
-                  View Case Study <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </div>
               </motion.div>
             ))}
           </div>
